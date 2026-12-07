@@ -218,3 +218,11 @@ By examining outpatient and inpatient/day-case waiting list trends, hospital com
 **Data Source:** National Treatment Purchase Fund (NTPF), Ireland.
 
 **Developed using:** Microsoft Power BI and Power Query.
+
+## Download the Power BI Dashboard
+
+The complete interactive Power BI dashboard is available below:
+
+[Download the Power BI Dashboard (.pbix)](dashboard/ireland-healthcare-waiting-list-analysis.pbix)
+
+Open the downloaded file using Microsoft Power BI Desktop.
