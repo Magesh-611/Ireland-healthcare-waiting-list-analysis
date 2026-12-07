@@ -129,6 +129,14 @@ Key visualizations include:
 
 ![National Comparison Dashboard](screenshots/national-comparison-dashboard.png)
 
+## Power BI Dashboard File
+
+The complete interactive Power BI dashboard is available here:
+
+[Download Power BI Dashboard](dashboard/ireland-healthcare-waiting-list-analysis.pbix)
+
+Open the file using Microsoft Power BI Desktop to explore the dashboard.
+
 ## Waiting Time Categories
 
 The analysis examines four waiting time categories:
